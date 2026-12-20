@@ -1,4 +1,5 @@
 package com.flona.ai.ui
+import androidx.compose.ui.Alignment
 
 import android.content.Intent
 import android.provider.Settings
