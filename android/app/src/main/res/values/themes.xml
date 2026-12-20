@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Flona" parent="android:Theme.Material.NoActionBar" />
+</resources>

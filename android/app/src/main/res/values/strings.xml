@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FLONA AI</string>
+    <string name="a11y_description">Lets FLONA AI scroll, go back and tap on-screen items, only when you ask it to. You can turn this off anytime.</string>
+</resources>
