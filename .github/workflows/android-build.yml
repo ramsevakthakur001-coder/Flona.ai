@@ -36,7 +36,8 @@ jobs:
           FLONA_BACKEND_URL: ${{ secrets.FLONA_BACKEND_URL }}
         run: gradle :app:assembleDebug --no-daemon
 
-      - name: Build release AAB
+      - name: Build release AAB (only if keystore is set)
+        if: ${{ secrets.KEYSTORE_BASE64 != '' }}
         env:
           FLONA_BACKEND_URL: ${{ secrets.FLONA_BACKEND_URL }}
           KEYSTORE_PATH: ${{ secrets.KEYSTORE_BASE64 != '' && format('{0}/release.jks', runner.temp) || '' }}
